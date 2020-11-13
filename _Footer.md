@@ -1,0 +1,1 @@
+Software Development @ Copenhagen Business Academy, Denmark 2020
