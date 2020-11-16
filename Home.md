@@ -11,7 +11,7 @@ _Large Systems Development, Fall 2020_
 
 ...
 
-Backend ![Node.js CI](https://github.com/Fraqs/LSD-Project.Backend/workflows/Node.js%20CI/badge.svg), Frontend ![Node.js CI](https://github.com/Fraqs/LSD-Project.Frontend/workflows/Node.js%20CI/badge.svg)
+![Backend CI](https://github.com/Fraqs/LSD-Project.Backend/workflows/Backend%20CI/badge.svg) ![Frontend CI](https://github.com/Fraqs/LSD-Project.Frontend/workflows/Frontend%20CI/badge.svg)
 
 ### Components
 
